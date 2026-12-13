@@ -1,0 +1,46 @@
+{
+  "name": "omp-agent-personas",
+  "version": "0.1.0",
+  "description": "oh-my-pi extension: pick an agent persona (a `mode: primary` agent definition) for the main chat at the start of a session.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "omp-extension",
+    "extension",
+    "agent",
+    "persona"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Flare576/omp-agent-personas.git"
+  },
+  "homepage": "https://github.com/Flare576/omp-agent-personas#readme",
+  "bugs": {
+    "url": "https://github.com/Flare576/omp-agent-personas/issues"
+  },
+  "omp": {
+    "extensions": [
+      "./agent-personas.ts"
+    ]
+  },
+  "files": [
+    "agent-personas.ts",
+    "persona-core.ts",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "peerDependencies": {
+    "@oh-my-pi/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@oh-my-pi/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}

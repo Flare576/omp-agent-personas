@@ -1,0 +1,5 @@
+node_modules/
+# No runtime dependencies, so there is nothing to lock; ignore stray lockfiles.
+bun.lock
+bun.lockb
+.DS_Store
